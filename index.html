@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FakeStoreAPI Task</title>
+</head>
+<body>
+  <h2>GET Request - Products</h2>
+  <button id="getProductsBtn">Show Products</button>
+  <div id="products"></div>
+
+  <h2>POST Request - Add New Product</h2>
+  <form id="productForm">
+    <input type="text" id="title" placeholder="Product title" required><br>
+    <input type="number" id="price" placeholder="Price" required><br>
+    <input type="text" id="description" placeholder="Description" required><br>
+    <input type="text" id="image" placeholder="Image URL" required><br>
+    <input type="text" id="category" placeholder="Category" required><br>
+    <button type="submit">Submit</button>
+  </form>
+
+  <div id="postResponse"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
